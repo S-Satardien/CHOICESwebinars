@@ -12,14 +12,14 @@
             font-family: 'Inter', sans-serif;
         }
     </style>
-    <!-- Tailwind Configuration for Custom Colors -->
+    <!-- Tailwind Configuration for Custom Colors (Uniform Red) -->
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     colors: {
-                        'primary-indigo': '#4F46E5', /* Replaces border-indigo-style */
-                        'secondary-cyan': '#06B6D4', /* Replaces border-cyan-style */
+                        // Defined a single primary red color for the uniform scheme
+                        'primary-red': '#DC2626', // Tailwind's red-600 equivalent
                     }
                 }
             }
@@ -29,66 +29,69 @@
 <body class="bg-gray-50 min-h-screen p-4 md:p-8">
 
     <header class="text-center mb-12">
-        <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 mb-2">Upcoming Webinars</h1>
-        <p class="text-xl text-gray-600">Discover essential topics from our experts.</p>
+        <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 mb-2">
+            NITAG Support Hub (NISH) Webinar Series
+        </h1>
+        <p class="text-xl text-gray-600">
+            Applying Vaccine Prioritization Strategies for Optimized Public Health Outcomes
+        </p>
     </header>
 
     <!-- Tiles Grid Container: Uses pure Tailwind utility classes -->
     <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
 
-        <!-- Tile 1: The Future of AI -->
-        <!-- Restored pure utility classes for styling and hover effects -->
-        <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 ease-in-out transform hover:scale-[1.02] border-t-4 border-primary-indigo cursor-pointer">
-            <span class="text-xs font-bold uppercase tracking-widest text-primary-indigo">Webinar 1</span>
-            <h2 class="text-2xl font-bold text-gray-900 mt-2 mb-3">The Future of AI in Content Creation</h2>
-            <p class="text-gray-600 mb-4">Learn how to leverage generative AI tools to scale your content strategy without sacrificing quality.</p>
+        <!-- Tile 1: Overview of New Vaccine Introduction, Prioritization and Optimization -->
+        <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 ease-in-out transform hover:scale-[1.02] border-t-4 border-primary-red cursor-pointer">
+            <span class="text-xs font-bold uppercase tracking-widest text-primary-red">Session 1</span>
+            <h2 class="text-2xl font-bold text-gray-900 mt-2 mb-3">Overview of Prioritization and Optimization</h2>
+            <p class="text-gray-600 mb-4">Build foundational understanding of NVI prioritization, optimization concepts, and the crucial role of the NITAG in decision-making.</p>
             <div class="flex justify-between items-center text-sm text-gray-500">
-                <p>🗓️ Oct 15, 2025</p>
-                <a href="#" class="font-semibold text-primary-indigo hover:text-indigo-700">Register Now &rarr;</a>
+                <p>🗓️ Oct 8, 2025</p>
+                <a href="#" class="font-semibold text-primary-red hover:text-red-700">View Details &rarr;</a>
             </div>
         </div>
 
-        <!-- Tile 2: Mastering Data Analytics -->
-        <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 ease-in-out transform hover:scale-[1.02] border-t-4 border-secondary-cyan cursor-pointer">
-            <span class="text-xs font-bold uppercase tracking-widest text-secondary-cyan">Webinar 2</span>
-            <h2 class="text-2xl font-bold text-gray-900 mt-2 mb-3">Mastering Modern Data Analytics Dashboards</h2>
-            <p class="text-gray-600 mb-4">A practical guide to transforming raw data into actionable insights using powerful visualization techniques.</p>
+        <!-- Tile 2: Introduction to NVI-PST Tool -->
+        <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 ease-in-out transform hover:scale-[1.02] border-t-4 border-primary-red cursor-pointer">
+            <span class="text-xs font-bold uppercase tracking-widest text-primary-red">Session 2</span>
+            <h2 class="text-2xl font-bold text-gray-900 mt-2 mb-3">Introduction to NVI-PST Tool</h2>
+            <p class="text-gray-600 mb-4">Familiarize participants with the NVI-PST and how its objectives, methodology, and toolkit complement existing decision-support tools (EtR).</p>
             <div class="flex justify-between items-center text-sm text-gray-500">
                 <p>🗓️ Oct 22, 2025</p>
-                <a href="#" class="font-semibold text-secondary-cyan hover:text-cyan-700">Register Now &rarr;</a>
+                <a href="#" class="font-semibold text-primary-red hover:text-red-700">View Details &rarr;</a>
             </div>
         </div>
 
-        <!-- Tile 3: Advanced React Hooks -->
-        <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 ease-in-out transform hover:scale-[1.02] border-t-4 border-green-500 cursor-pointer">
-            <span class="text-xs font-bold uppercase tracking-widest text-green-600">Webinar 3</span>
-            <h2 class="text-2xl font-bold text-gray-900 mt-2 mb-3">Advanced React Hooks for State Management</h2>
-            <p class="text-gray-600 mb-4">Deep dive into custom hooks, reducers, and context to build highly maintainable applications.</p>
+        <!-- Tile 3: NVI-PST Tool: Defining Criteria -->
+        <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 ease-in-out transform hover:scale-[1.02] border-t-4 border-primary-red cursor-pointer">
+            <span class="text-xs font-bold uppercase tracking-widest text-primary-red">Session 3</span>
+            <h2 class="text-2xl font-bold text-gray-900 mt-2 mb-3">NVI-PST Tool: Defining Criteria</h2>
+            <p class="text-gray-600 mb-4">Equip NITAGs to define and adapt prioritization criteria appropriate to their context, including collecting country preferences.</p>
             <div class="flex justify-between items-center text-sm text-gray-500">
-                <p>🗓️ Nov 5, 2025</p>
-                <a href="#" class="font-semibold text-green-600 hover:text-green-800">Register Now &rarr;</a>
+                <p>🗓️ Nov TBC</p>
+                <a href="#" class="font-semibold text-primary-red hover:text-red-700">View Details &rarr;</a>
             </div>
         </div>
 
-        <!-- Tile 4: Product Management Strategies -->
-        <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 ease-in-out transform hover:scale-[1.02] border-t-4 border-red-500 cursor-pointer">
-            <span class="text-xs font-bold uppercase tracking-widest text-red-600">Webinar 4</span>
-            <h2 class="text-2xl font-bold text-gray-900 mt-2 mb-3">Scaling Your Product: From MVP to Enterprise</h2>
-            <p class="text-gray-600 mb-4">Key strategies for product managers to navigate growth phases and manage technical debt effectively.</p>
+        <!-- Tile 4: NVI Prioritization: Application & Lessons Learned -->
+        <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 ease-in-out transform hover:scale-[1.02] border-t-4 border-primary-red cursor-pointer">
+            <span class="text-xs font-bold uppercase tracking-widest text-primary-red">Session 4</span>
+            <h2 class="text-2xl font-bold text-gray-900 mt-2 mb-3">NVI Prioritization: Application</h2>
+            <p class="text-gray-600 mb-4">Enable practical application of the tool through discussions on importance, feasibility, sequencing, and lessons learned from other countries.</p>
             <div class="flex justify-between items-center text-sm text-gray-500">
-                <p>🗓️ Nov 19, 2025</p>
-                <a href="#" class="font-semibold text-red-600 hover:text-red-800">Register Now &rarr;</a>
+                <p>🗓️ Dec TBC</p>
+                <a href="#" class="font-semibold text-primary-red hover:text-red-700">View Details &rarr;</a>
             </div>
         </div>
 
-        <!-- Tile 5: Digital Marketing Trends -->
-        <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 ease-in-out transform hover:scale-[1.02] border-t-4 border-amber-500 cursor-pointer">
-            <span class="text-xs font-bold uppercase tracking-widest text-amber-600">Webinar 5</span>
-            <h2 class="text-2xl font-bold text-gray-900 mt-2 mb-3">Top 5 Digital Marketing Trends of the Year</h2>
-            <p class="text-gray-600 mb-4">Stay ahead of the curve with the latest changes in SEO, social media, and paid advertising ecosystems.</p>
+        <!-- Tile 5: Deep Dive: Vaccine Program Optimization -->
+        <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 ease-in-out transform hover:scale-[1.02] border-t-4 border-primary-red cursor-pointer">
+            <span class="text-xs font-bold uppercase tracking-widest text-primary-red">Session 5</span>
+            <h2 class="text-2xl font-bold text-gray-900 mt-2 mb-3">Deep Dive: Program Optimization</h2>
+            <p class="text-gray-600 mb-4">Strengthen the ability to assess when and how optimization should occur, including shared definitions and review of possible vaccine switches.</p>
             <div class="flex justify-between items-center text-sm text-gray-500">
-                <p>🗓️ Dec 3, 2025</p>
-                <a href="#" class="font-semibold text-amber-600 hover:text-amber-800">Register Now &rarr;</a>
+                <p>🗓️ Jan TBC</p>
+                <a href="#" class="font-semibold text-primary-red hover:text-red-700">View Details &rarr;</a>
             </div>
         </div>
     </div>
